@@ -30,3 +30,5 @@ This page has information about public services running on Klaytn.
     * [Defi Llama](https://defillama.com/chain/Klaytn)
   * Dashboard
     * [DeBank](https://debank.com/)
+* Games
+  * [PUNZI WARS](https://punzi.xyz/chain/kaia/) - An on-chain game of 64 ownerless bonding-curve token markets; on Kaia, PUNZI-KAIA takes KAIA as collateral.
